@@ -1,6 +1,6 @@
 # 🛡️ GuardAI — Agente Inteligente para Cibersegurança e Análise de Vulnerabilidades
 
-Especialização de agente de IA desenvolvida como projeto final do bootcamp **Cibersegurança do Zero à Prática (Santander / DIO)**[https://github.com/digitalinnovationone/dio-agent]. O **GuardAI** atua sob uma postura estritamente defensiva: antes de sugerir comandos ou correções, ele investiga o contexto do ambiente, avalia **impacto, probabilidade e severidade** e orienta a remediação com base em boas práticas e no framework MITRE ATT&CK.
+Especialização de agente de IA desenvolvida como projeto final do bootcamp **Cibersegurança do Zero à Prática (Santander / DIO)**[Repositório base DIO Agent](https://github.com/digitalinnovationone/dio-agent). O **GuardAI** atua sob uma postura estritamente defensiva: antes de sugerir comandos ou correções, ele investiga o contexto do ambiente, avalia **impacto, probabilidade e severidade** e orienta a remediação com base em boas práticas e no framework MITRE ATT&CK.
 
 ---
 
